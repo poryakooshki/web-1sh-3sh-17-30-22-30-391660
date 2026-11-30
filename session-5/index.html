@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>session-5</title>
+  <link rel="stylesheet" href="./src/css/main.css">
+</head>
+
+<body>
+
+  <a href="./test.html">next page</a>
+
+  <div class="cover">
+    <label class="modal" for="modal">click</label>
+    <input type="checkbox" name="modal" id="modal">
+    <div class="product">
+      <img src="./src/images/images.jfif" alt="">
+
+
+      <div class="product-caption">
+        <h2>hello world!</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti perferendis hic est in quae, fuga accusamus
+          magnam harum! Commodi sed aspernatur ut accusantium, enim provident? Commodi laudantium natus, incidunt autem
+          ducimus eum itaque, consectetur iste velit accusantium quam libero. Esse blanditiis id repellendus dolor
+          accusantium veritatis voluptatum necessitatibus consequuntur! Dicta!</p>
+      </div>
+    </div>
+    <div class="right"></div>
+    <div class="left"></div>
+  </div>
+
+
+  <script>
+
+    let music = new Audio();
+    music.src = "./src/music/m-1.mp3";
+    let cover = document.querySelector(".cover");
+    cover.addEventListener("mouseenter", () => {
+      music.play();
+    });
+    cover.addEventListener("mouseleave", () => {
+      music.pause();
+    });
+
+
+  </script>
+
+</body>
+
+</html>
